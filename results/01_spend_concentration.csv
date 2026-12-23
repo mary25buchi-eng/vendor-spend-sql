@@ -1,0 +1,11 @@
+vendor_name,category,risk_tier,spend,share_pct,running_pct
+Vendor 09,Data services,Critical,423035.83,13.7,13.7
+Vendor 04,Data services,Critical,359029.82,11.6,25.3
+Vendor 01,Consulting,Medium,236027.62,7.6,33.0
+Vendor 06,Consulting,Medium,224787.67,7.3,40.2
+Vendor 19,Data services,Medium,210999.81,6.8,47.1
+Vendor 11,Consulting,Medium,165956.75,5.4,52.4
+Vendor 25,Software,High,158353.56,5.1,57.6
+Vendor 16,Consulting,Medium,141949.81,4.6,62.2
+Vendor 15,Software,Low,123484.32,4.0,66.1
+Vendor 21,Consulting,High,108244.21,3.5,69.7

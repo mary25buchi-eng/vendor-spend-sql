@@ -1,0 +1,26 @@
+vendor_id,vendor_name,category,risk_tier
+1,Vendor 01,Consulting,Medium
+2,Vendor 02,Facilities,High
+3,Vendor 03,Marketing,Critical
+4,Vendor 04,Data services,Critical
+5,Vendor 05,Software,Medium
+6,Vendor 06,Consulting,Medium
+7,Vendor 07,Facilities,High
+8,Vendor 08,Marketing,Medium
+9,Vendor 09,Data services,Critical
+10,Vendor 10,Software,High
+11,Vendor 11,Consulting,Medium
+12,Vendor 12,Facilities,High
+13,Vendor 13,Marketing,High
+14,Vendor 14,Data services,Critical
+15,Vendor 15,Software,Low
+16,Vendor 16,Consulting,Medium
+17,Vendor 17,Facilities,Low
+18,Vendor 18,Marketing,High
+19,Vendor 19,Data services,Medium
+20,Vendor 20,Software,Low
+21,Vendor 21,Consulting,High
+22,Vendor 22,Facilities,Low
+23,Vendor 23,Marketing,Low
+24,Vendor 24,Data services,Low
+25,Vendor 25,Software,High

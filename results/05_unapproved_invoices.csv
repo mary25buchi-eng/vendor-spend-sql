@@ -1,0 +1,5 @@
+invoice_number,vendor_name,risk_tier,invoice_date,amount
+INV-15-004,Vendor 15,Low,2025-04-16,10229.82
+INV-02-004,Vendor 02,High,2025-04-06,5617.36
+INV-08-005,Vendor 08,Medium,2025-05-17,4583.93
+INV-22-009,Vendor 22,Low,2025-09-05,4210.56
